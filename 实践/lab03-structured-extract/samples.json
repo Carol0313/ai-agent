@@ -1,0 +1,26 @@
+[
+  {
+    "id": "s1",
+    "text": "讲解清楚，实验也能跟上，我准备继续学下一课。",
+    "expect_sentiment": "positive",
+    "expect_action_needed": false
+  },
+  {
+    "id": "s2",
+    "text": "内容还行，但是 Windows 下激活虚拟环境的命令写得不够具体。",
+    "expect_sentiment": "neutral",
+    "expect_action_needed": true
+  },
+  {
+    "id": "s3",
+    "text": "完全看不懂，例子和正文对不上，浪费时间。",
+    "expect_sentiment": "negative",
+    "expect_action_needed": true
+  },
+  {
+    "id": "s4",
+    "text": "嗯。",
+    "expect_sentiment": "neutral",
+    "expect_action_needed": false
+  }
+]

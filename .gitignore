@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+data/index/
+实践/**/output/
+实践/lab01-cli-todo/data/tasks.json
+项目/**/output/
+.DS_Store
+Thumbs.db

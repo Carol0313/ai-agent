@@ -1,0 +1,14 @@
+---
+description: 实践与项目中的 Python 工程约定
+globs: **/*.py
+alwaysApply: false
+---
+
+# Python 实验约定
+
+- 使用类型标注。公共函数写简短 docstring。
+- 密钥只从环境变量读取。
+- 网络调用设置超时，失败要抛出可读错误。
+- LLM 调用记录：模型名、耗时、输入输出 token（若 API 返回）。
+- 不要在循环里无上限调用模型。Agent 必须有 `max_steps`。
+- 新功能先写最小可运行版本，再加缓存、并发和界面。

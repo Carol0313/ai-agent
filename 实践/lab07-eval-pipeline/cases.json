@@ -1,0 +1,38 @@
+[
+  {
+    "id": "e1",
+    "text": "讲解清楚，实验也能跟上。",
+    "pred": {
+      "sentiment": "positive",
+      "topics": ["讲解", "实验"],
+      "action_needed": false,
+      "summary": "课程讲解清楚且实验可跟上"
+    },
+    "expect_sentiment": "positive",
+    "expect_action_needed": false
+  },
+  {
+    "id": "e2",
+    "text": "希望补充 Windows 命令。",
+    "pred": {
+      "sentiment": "neutral",
+      "topics": ["Windows"],
+      "action_needed": true,
+      "summary": "希望补充 Windows 相关命令"
+    },
+    "expect_sentiment": "neutral",
+    "expect_action_needed": true
+  },
+  {
+    "id": "e3",
+    "text": "完全看不懂。",
+    "pred": {
+      "sentiment": "negative",
+      "topics": ["理解"],
+      "action_needed": true,
+      "summary": "学习者表示完全看不懂"
+    },
+    "expect_sentiment": "negative",
+    "expect_action_needed": true
+  }
+]
